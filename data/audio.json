@@ -1,0 +1,23 @@
+{
+  "mus_menu":      {"fichier": "mus_menu",      "bus": "Musique",  "db": -8,  "boucle": true,  "moment": "Menu"},
+  "mus_dessin":    {"fichier": "mus_dessin",    "bus": "Musique",  "db": -14, "boucle": true,  "moment": "Dessin au début"},
+  "mus_tension":   {"fichier": "mus_tension",   "bus": "Musique",  "db": -10, "boucle": true,  "moment": "Annonce et dispute"},
+  "mus_fin":       {"fichier": "mus_fin",       "bus": "Musique",  "db": -10, "boucle": true,  "moment": "Ligne écrite dans le carnet"},
+  "amb_chambre":   {"fichier": "amb_chambre",   "bus": "Ambiance", "db": -6,  "boucle": true,  "moment": "Fond de la chambre"},
+  "amb_maison":    {"fichier": "amb_maison",    "bus": "Ambiance", "db": -10, "boucle": true,  "moment": "Fond du rez-de-chaussée"},
+  "amb_pluie":     {"fichier": "amb_pluie",     "bus": "Ambiance", "db": -9,  "boucle": true,  "moment": "Pluie, la nuit"},
+  "horloge":       {"fichier": "horloge",       "bus": "Effets",   "db": -12, "boucle": true,  "moment": "Horloge de la salle à manger"},
+  "couverts":      {"fichier": "couverts",      "bus": "Effets",   "db": -12, "boucle": true,  "moment": "Repas"},
+  "pas_bois":      {"fichier": "pas_bois",      "bus": "Effets",   "db": -8,  "boucle": true,  "moment": "Pas"},
+  "pas_escalier":  {"fichier": "pas_escalier",  "bus": "Effets",   "db": -6,  "boucle": true,  "moment": "Escalier"},
+  "porte_ouvre":   {"fichier": "porte_ouvre",   "bus": "Effets",   "db": -4,  "boucle": false, "moment": "Porte"},
+  "porte_ferme":   {"fichier": "porte_ferme",   "bus": "Effets",   "db": -4,  "boucle": false, "moment": "Porte"},
+  "tiroir":        {"fichier": "tiroir",        "bus": "Effets",   "db": -4,  "boucle": false, "moment": "Tiroir du carnet"},
+  "crayon":        {"fichier": "crayon",        "bus": "Effets",   "db": -2,  "boucle": true,  "moment": "Dessin et écriture"},
+  "page":          {"fichier": "page",          "bus": "Effets",   "db": -2,  "boucle": false, "moment": "Carnet"},
+  "chaise_tombe":  {"fichier": "chaise_tombe",  "bus": "Effets",   "db": 0,   "boucle": false, "moment": "La mère se lève"},
+  "poing_table":   {"fichier": "poing_table",   "bus": "Effets",   "db": 2,   "boucle": false, "moment": "Poing du père"},
+  "tasses":        {"fichier": "tasses",        "bus": "Effets",   "db": -2,  "boucle": false, "moment": "Les tasses tressautent"},
+  "telephone":     {"fichier": "telephone",     "bus": "Effets",   "db": 0,   "boucle": false, "moment": "Ludo pose son téléphone"},
+  "coeur":         {"fichier": "coeur",         "bus": "Effets",   "db": -4,  "boucle": true,  "moment": "Après la dispute"}
+}

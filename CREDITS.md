@@ -1,0 +1,10 @@
+# Crédits
+
+- Histoire : « Ludo ».
+- Moteur : Godot Engine (licence MIT).
+- Modèles 3D : formes simples créées dans le code.
+- Icône : dessinée pour le projet.
+
+## Sons (Pixabay Content License — https://pixabay.com/service/license-summary/)
+Voir `SONS.md` pour le lien de chaque fichier. Ne comptent que les fichiers réellement déposés dans `assets/audio/`.
+Note : quelques musiques Pixabay sont enregistrées au Content ID ; cela ne concerne que la mise en ligne de vidéos du jeu.

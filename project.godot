@@ -1,0 +1,25 @@
+config_version=5
+
+[application]
+
+config/name="Ludo"
+run/main_scene="res://scenes/principal.tscn"
+config/features=PackedStringArray("4.8", "Forward Plus")
+config/icon="res://icon.svg"
+
+[autoload]
+
+Reglages="*res://scripts/systemes/reglages.gd"
+Sons="*res://scripts/systemes/sons.gd"
+
+[display]
+
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/size/mode=3
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+
+[rendering]
+
+renderer/rendering_method="forward_plus"

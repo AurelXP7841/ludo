@@ -1,0 +1,65 @@
+{
+  "personnages": {
+    "ludo":  {"nom": "Ludo", "couleur": "#f0a35e"},
+    "mere":  {"nom": "La mère", "couleur": "#e0607a"},
+    "pere":  {"nom": "Le père", "couleur": "#7fa6d9"},
+    "soeur": {"nom": "La petite sœur", "couleur": "#c9b6f2"},
+    "pensee": {"nom": "", "couleur": "#d9d4c7", "italique": true}
+  },
+  "objectifs": {
+    "dessiner": "Dessiner au bureau",
+    "ranger": "Cacher le carnet dans le tiroir",
+    "descendre": "Descendre à table",
+    "asseoir": "S’asseoir à table",
+    "annoncer": "Trouver le moment de parler",
+    "telephone": "Poser le téléphone sur la table",
+    "monter": "Monter dans sa chambre",
+    "carnet": "Retrouver le carnet dans le tiroir"
+  },
+  "dialogues": {
+    "reveil": [
+      {"qui": "pensee", "texte": "Des mois que je garde ça pour moi. Je l’ai répété devant le miroir, dans le bus, en ponçant des planches à l’atelier."},
+      {"qui": "pensee", "texte": "Aujourd’hui c’est dimanche. Tout le monde sera là. Avant, un petit dessin, pour me calmer."}
+    ],
+    "miroir": [
+      {"qui": "ludo", "texte": "« J’ai quelque chose à vous annoncer… » Non. Plus calme."},
+      {"qui": "ludo", "texte": "« J’ai quelque chose à vous annoncer. »"}
+    ],
+    "fenetre": [{"qui": "pensee", "texte": "Le jardin, le cabanon, le vieux bidon rouillé. Un dimanche comme les autres."}],
+    "lit": [{"qui": "pensee", "texte": "Pas maintenant. Si je me couche, je ne me relève pas, et je ne dirai rien."}],
+    "affiche": [{"qui": "pensee", "texte": "Un plan de l’atelier. Une étagère en chêne. Ça, au moins, ils en sont fiers."}],
+    "apres_dessin": [
+      {"qui": "pensee", "texte": "Un renard. Il a l’air plus sûr de lui que moi."},
+      {"qui": "mere", "texte": "Ludo ! On mange, descends !"},
+      {"qui": "pensee", "texte": "Ranger le carnet d’abord."}
+    ],
+    "table": [
+      {"qui": "pere", "texte": "Ah, quand même. Assieds-toi, ça va refroidir."},
+      {"qui": "soeur", "texte": "Ludo, tu t’es mis du crayon sur la main."},
+      {"qui": "pensee", "texte": "Mange un peu. Attends un blanc. Et dis-le."}
+    ],
+    "attente_1": [{"qui": "mere", "texte": "Tu n’as rien avalé. Il a quoi, mon plat ?"}],
+    "attente_2": [{"qui": "pere", "texte": "Et à l’atelier, ça avance, ton étagère ?"}, {"qui": "ludo", "texte": "Oui. J’ai presque fini de poncer."}],
+    "annonce_avant": [{"qui": "ludo", "texte": "J’ai quelque chose à vous annoncer. Je suis furry."}],
+    "annonce_mere": [
+      {"qui": "mere", "texte": "Furry ?! Ces tarés qui se reniflent le cul comme des clébards ? Putain de merde, neuf mois à te porter pour chier une raclure pareille !"},
+      {"qui": "ludo", "texte": "Non, maman, ce n’est pas la même chose, laisse-moi t’expliquer…"},
+      {"qui": "mere", "texte": "Ta gueule ! Ferme ta putain de gueule, espèce de sac à merde ! Chaque mot qui en sort me donne envie de gerber !"}
+    ],
+    "annonce_pere": [
+      {"qui": "pere", "texte": "Espèce de petite merde, tu nous fais honte ! Après tout ce qu’on a fait pour toi, tu nous chies à la gueule comme ça, sale ingrat ?"}
+    ],
+    "annonce_soeur": [{"qui": "pensee", "texte": "Dans un coin, ma petite sœur s’est recroquevillée contre le mur, les mains sur les oreilles."}],
+    "annonce_telephone": [
+      {"qui": "mere", "texte": "Ton téléphone ! Ton ordinateur ! Tout de suite, pauvre sous-merde ! Et tes dessins de tordu, tes chiffons, tout ça finit à la poubelle !"}
+    ],
+    "reponse": [
+      {"qui": "ludo", "texte": "Vous êtes de sacrés connards. Vous ne m’avez même pas laissé finir une putain de phrase."},
+      {"qui": "pensee", "texte": "Personne ne répond."}
+    ],
+    "interrupteur": [{"qui": "pensee", "texte": "Non. Pas de lumière. Je ne veux rien voir."}],
+    "noir": [{"qui": "pensee", "texte": "Au fond du tiroir. Le vieux carnet, et un bout de mine. À tâtons."}]
+  },
+  "resume_annonce": "À table, Ludo annonce qu’il est furry. Ses parents réagissent avec une grande violence verbale, l’insultent et confisquent son téléphone et son ordinateur. Sa petite sœur, effrayée, se réfugie dans un coin. Ludo pose son téléphone, leur répond qu’ils ne l’ont même pas laissé finir sa phrase, puis monte dans sa chambre.",
+  "ligne_carnet": "Ils ont confisqué mes affaires. Pas ce que je suis."
+}

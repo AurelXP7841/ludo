@@ -1,0 +1,5 @@
+[
+  {"numero": 1, "titre": "L’annonce", "script": "res://scripts/chapitres/chapitre_01.gd"},
+  {"numero": 2, "titre": "Un champ de bataille silencieux", "script": ""},
+  {"numero": 3, "titre": "Mille deux cents euros", "script": ""}
+]

@@ -1,0 +1,2 @@
+Déposez ici les fichiers MP3 avec le nom exact indiqué dans SONS.md (ex. : crayon.mp3).
+Ils seront pris automatiquement à la compilation suivante.
