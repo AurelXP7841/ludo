@@ -19,5 +19,14 @@
   "poing_table":   {"fichier": "poing_table",   "bus": "Effets",   "db": 2,   "boucle": false, "moment": "Poing du père"},
   "tasses":        {"fichier": "tasses",        "bus": "Effets",   "db": -2,  "boucle": false, "moment": "Les tasses tressautent"},
   "telephone":     {"fichier": "telephone",     "bus": "Effets",   "db": 0,   "boucle": false, "moment": "Ludo pose son téléphone"},
-  "coeur":         {"fichier": "coeur",         "bus": "Effets",   "db": -4,  "boucle": true,  "moment": "Après la dispute"}
+  "coeur":         {"fichier": "coeur",         "bus": "Effets",   "db": -4,  "boucle": true,  "moment": "Après la dispute"},
+  "feu_bidon": {"fichier": "feu_bidon", "bus": "Effets", "db": 0, "boucle": true, "moment": "Carnet brûlé dans le bidon"},
+  "papier_brule": {"fichier": "papier_brule", "bus": "Effets", "db": -4, "boucle": false, "moment": "Les pages brûlent"},
+  "papier_dechire": {"fichier": "papier_dechire", "bus": "Effets", "db": 0, "boucle": false, "moment": "Feuille déchirée"},
+  "papier_froisse": {"fichier": "papier_froisse", "bus": "Effets", "db": -2, "boucle": false, "moment": "Cacher une feuille"},
+  "briquet": {"fichier": "briquet", "bus": "Effets", "db": 0, "boucle": false, "moment": "Briquet au-dessus de l’évier"},
+  "parquet": {"fichier": "parquet", "bus": "Effets", "db": 0, "boucle": false, "moment": "Latte du parquet"},
+  "fouille": {"fichier": "fouille", "bus": "Effets", "db": 0, "boucle": false, "moment": "La mère ou le père fouille"},
+  "poncage": {"fichier": "poncage", "bus": "Effets", "db": -4, "boucle": true, "moment": "Poncer à l’atelier"},
+  "vis": {"fichier": "vis", "bus": "Effets", "db": 0, "boucle": false, "moment": "Pot de vis"}
 }

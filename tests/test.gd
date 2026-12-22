@@ -1,5 +1,5 @@
 extends Node
-## Robot qui joue le chapitre 1 du début à la fin, en marchant réellement.
+## Robot qui joue les chapitres 1 et 2 du début à la fin, en marchant réellement.
 
 var jeu: Node
 var ch: Node
@@ -21,6 +21,7 @@ func _ready() -> void:
 	Engine.max_physics_steps_per_frame = 32
 	await _parcours()
 	await _cas_annexes()
+	await _chapitre_2()
 	for e in echecs:
 		print("ECHEC: ", e)
 	print("RESULTAT: ", "OK" if echecs.is_empty() else "ECHEC")
@@ -124,7 +125,7 @@ func _parcours() -> void:
 	await _marcher(3.0, -3.0)
 	await _activer("porte")
 	await _images(40)
-	await _marcher(0.8, -3.0)
+	await _marcher(1.34, -3.0)
 	if not await _jusqua(func() -> bool: return ch.etat == "noir" and ch.joueur.libre, "retour dans la chambre"):
 		return
 	await _marcher(-0.6, -3.3)
@@ -162,5 +163,88 @@ func _cas_annexes() -> void:
 	jeu.mettre_en_pause()
 	await _images(3)
 	jeu.reprendre()
+	jeu.au_menu()
+	await _images(5)
+
+
+func _lancer_2(etape: String) -> void:
+	fini = false
+	jeu.lancer(2, etape)
+	ch = jeu.chapitre
+	ch.termine.disconnect(jeu.au_menu)
+	ch.termine.connect(func() -> void: fini = true)
+
+
+## Attend que la zone soit utilisable, marche jusqu’au point, puis l’active.
+func _aller_activer(nom: String, x: float, zz: float) -> bool:
+	if not await _jusqua(func() -> bool: return ch.z[nom].actif and ch.joueur.libre, "chapitre 2, " + nom):
+		return false
+	await _marcher(x, zz)
+	await _activer(nom)
+	return true
+
+
+func _chapitre_2() -> void:
+	Reglages.valeurs["passer_scenes"] = false
+	_lancer_2("debut")
+	if not await _aller_activer("couette", -3.0, -3.6):
+		return
+	if not await _jusqua(func() -> bool: return ch.get_children().any(func(c: Node) -> bool: return c is Dessin), "feuille sous la couette"):
+		return
+	for c in ch.get_children():
+		if c is Dessin:
+			for i in 40:
+				c.avancer_point()
+	if not await _jusqua(func() -> bool: return ch.etat == "cacher", "début de l’inspection"):
+		return
+	await _marcher(-3.0, -3.0)
+	await _activer("matelas")
+	await _marcher(-2.6, 0.2)
+	await _activer("latte")
+	await _marcher(0.0, 0.8)
+	await _activer("sac")
+	if ch.a_cacher != 0:
+		echecs.append("feuilles non cachées : %d" % ch.a_cacher)
+	if not await _aller_activer("etabli", 40.0, 0.3):
+		return
+	Input.action_press("interagir")
+	var ponce: bool = await _jusqua(func() -> bool: return ch.z["kraft"].actif, "planche poncée")
+	Input.action_release("interagir")
+	if not ponce:
+		return
+	if not await _aller_activer("kraft", 36.4, -2.2):
+		return
+	if not await _aller_activer("collegue", 41.4, 0.6):
+		return
+	if not await _aller_activer("pot", 43.4, -2.3):
+		return
+	if not await _aller_activer("porte", 1.0, -3.0):
+		return
+	await _images(40)
+	await _marcher(2.55, -3.0)
+	if not await _jusqua(func() -> bool: return ch.etat == "ticket" and ch.joueur.libre, "la sœur dans le couloir"):
+		return
+	await _marcher(1.0, -3.0)
+	if not await _aller_activer("ticket", -1.2, -3.2):
+		return
+	Input.action_press("interagir")
+	var ok: bool = await _jusqua(func() -> bool: return fini, "ticket écrit, fin du chapitre 2")
+	Input.action_release("interagir")
+	if ok and Reglages.chapitre != 3:
+		echecs.append("sauvegarde de fin du chapitre 2 absente")
+
+	# Temps écoulé sans rien cacher : la partie continue quand même.
+	_lancer_2("inspection")
+	await _jusqua(func() -> bool: return ch.etat == "cacher", "reprise inspection")
+	await _jusqua(func() -> bool: return ch.etat == "atelier" and ch.joueur.libre, "temps écoulé, pas de blocage")
+	if ch.trouvees != 3:
+		echecs.append("feuilles trouvées après temps écoulé : %d" % ch.trouvees)
+	# Scènes passées en résumé, et reprise « soir ».
+	Reglages.valeurs["passer_scenes"] = true
+	_lancer_2("inspection")
+	await _jusqua(func() -> bool: return ch.etat == "atelier" and ch.joueur.libre, "carnet brûlé en résumé")
+	_lancer_2("soir")
+	await _jusqua(func() -> bool: return ch.etat == "couloir" and ch.joueur.libre, "reprise soir")
+	Reglages.valeurs["passer_scenes"] = false
 	jeu.au_menu()
 	await _images(5)

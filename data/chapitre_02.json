@@ -1,0 +1,65 @@
+{
+  "personnages": {
+    "ludo":  {"nom": "Ludo", "couleur": "#f0a35e"},
+    "mere":  {"nom": "La mère", "couleur": "#e0607a"},
+    "pere":  {"nom": "Le père", "couleur": "#7fa6d9"},
+    "collegue": {"nom": "Un collègue", "couleur": "#9ac48a"},
+    "pensee": {"nom": "", "couleur": "#d9d4c7", "italique": true}
+  },
+  "objectifs": {
+    "couette": "Dessiner sous la couette",
+    "cacher": "Cacher les feuilles avant qu’elle entre",
+    "poncer": "Poncer la planche",
+    "kraft": "Prendre du papier kraft",
+    "collegue": "Parler au collègue",
+    "pot": "Cacher le calepin dans le pot de vis",
+    "couloir": "Sortir dans le couloir",
+    "ticket": "Écrire au dos du ticket"
+  },
+  "dialogues": {
+    "rendu": [
+      {"qui": "pere", "texte": "Ton téléphone. Ton ordinateur. On les a vidés."},
+      {"qui": "mere", "texte": "À la moindre bêtise, on reprend tout."},
+      {"qui": "pensee", "texte": "Plus un seul dessin. Depuis, la maison est un champ de bataille où personne ne tire."}
+    ],
+    "nuit": [{"qui": "pensee", "texte": "Ils dorment. La lampe de poche, sous la couette. Trois feuilles."}],
+    "matin": [{"qui": "pensee", "texte": "Sept heures. Elle va monter inspecter. Vite."}],
+    "entree": [{"qui": "pensee", "texte": "Elle fouille comme une douanière."}],
+    "trouve": [{"qui": "mere", "texte": "Et ça, c’est quoi ?"}, {"qui": "pensee", "texte": "Déchiré. Une feuille de moins."}],
+    "rien": [{"qui": "pensee", "texte": "Rien. Pour cette fois."}],
+    "sport": [
+      {"qui": "pensee", "texte": "Mardi. Elle ouvre le sac de sport. Le premier carnet. Au fond."},
+      {"qui": "pensee", "texte": "Mon père le prend et descend au jardin, sans un mot."}
+    ],
+    "brule": [
+      {"qui": "pensee", "texte": "Le vieux bidon rouillé, près du cabanon. Les pages se tordent."},
+      {"qui": "pensee", "texte": "L’odeur du papier brûlé flotte jusqu’au soir."}
+    ],
+    "atelier": [{"qui": "pensee", "texte": "L’atelier. Ici, ça sent le bois, pas la fumée."}],
+    "poncer": [{"qui": "pensee", "texte": "Il y a des chutes de papier kraft près de l’établi."}],
+    "kraft": [{"qui": "pensee", "texte": "Un grand morceau. Plié en huit, ça tient dans une chaussette."}],
+    "collegue": [
+      {"qui": "collegue", "texte": "Tiens. Un vieux calepin, il traînait dans mon casier. Il te servira plus qu’à moi."},
+      {"qui": "ludo", "texte": "Merci."}
+    ],
+    "pot": [{"qui": "pensee", "texte": "Au fond du pot de vis. Personne de ma famille ne mettra jamais les pieds ici."}],
+    "manteau": [
+      {"qui": "mere", "texte": "Un renard. Dans ton manteau."},
+      {"qui": "pensee", "texte": "Elle le déchire en petits morceaux. Puis elle les brûle un à un, au-dessus de l’évier."}
+    ],
+    "fouille": [{"qui": "pensee", "texte": "Les placards. Le matelas. Il retourne tout."}],
+    "affront": [
+      {"qui": "pere", "texte": "Tu me prends pour un con, petit fumier ?"},
+      {"qui": "ludo", "texte": "Non, papa. Je te prends pour un gros con qui cherche au mauvais endroit."}
+    ],
+    "soeur": [
+      {"qui": "pensee", "texte": "Ma petite sœur me croise. Sa main frôle la mienne, et elle s’éloigne."},
+      {"qui": "pensee", "texte": "Dans ma poche : un crayon et trois feuilles pliées."}
+    ]
+  },
+  "resumes": {
+    "brule": "La mère trouve le premier carnet dans le sac de sport. Le père le brûle dans le bidon du jardin. Ludo regarde depuis sa fenêtre.",
+    "manteau": "En fouillant le manteau de Ludo, sa mère trouve un renard au crayon. Elle le déchire et brûle les morceaux au-dessus de l’évier."
+  },
+  "ligne_carnet": "Ils brûlent le papier. Mais le renard, lui, ne tient pas dans une cheminée."
+}

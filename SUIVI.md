@@ -8,7 +8,8 @@
 - Lire le résultat de la compilation et `test.log`, corriger.
 - Régler lumières, placements et volumes d'après les retours.
 - Remplacer les formes simples par des modèles CC0 (Kenney, Quaternius).
-- Chapitre 2 : seulement après accord.
+- Chapitre 2 (v0.2) : fait, à essayer par l’auteur.
+- Chapitre 3 : seulement après accord.
 
 ## Décisions
 - Godot 4.8 ; dialogues et sons décrits dans `data/`.
@@ -19,3 +20,9 @@
 ## Organisation
 - `scripts/systemes` réglages, sauvegarde, sons, cinématiques · `scripts/joueur` · `scripts/ui` · `scripts/monde` · `scripts/chapitres`
 - Nouveau chapitre : un script + un JSON, puis l'ajouter dans `data/chapitres.json`.
+
+## Chapitre 2 (22/12/2026)
+- Joué en entier par le robot sous Godot 4.8 (sans écran) : réussi. Images contrôlées avec le rendu « Compatibility », pas Forward+. Aucun son écouté.
+- Ajouts hors histoire (à valider) : répliques au retour des appareils, quatre cachettes avec 40 s (la mère en contrôle deux au hasard), ponçage, réplique du collègue.
+- Robot du chapitre 1 corrigé (il visait un point après le déclenchement de la scène).
+- Le dépôt reçu n’avait pas les personnages lisses ni les portes du couloir cités dans le document de reprise : à vérifier avec l’auteur.

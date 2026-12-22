@@ -8,3 +8,6 @@
 ## Sons (Pixabay Content License — https://pixabay.com/service/license-summary/)
 Voir `SONS.md` pour le lien de chaque fichier. Ne comptent que les fichiers réellement déposés dans `assets/audio/`.
 Note : quelques musiques Pixabay sont enregistrées au Content ID ; cela ne concerne que la mise en ligne de vidéos du jeu.
+
+## Sons ajoutés au chapitre 2
+Pixabay Content License, sauf `parquet` : Mixkit Sound Effects Free License. Liens dans `SONS.md`.

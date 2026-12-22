@@ -25,3 +25,19 @@
 | `tasses.mp3` | Les tasses tressautent | https://pixabay.com/sound-effects/household-cup-on-table-91925/ | Pixabay |
 | `telephone.mp3` | Téléphone posé | https://pixabay.com/sound-effects/setting-a-phone-down-136408 | Pixabay |
 | `coeur.mp3` | Après la dispute | https://pixabay.com/sound-effects/film-special-effects-heartbeat-slow-quiet-and-simple-529662/ | Pixabay |
+
+# Sons du chapitre 2
+
+Même dossier : `assets/audio/`. Les musiques, pas, portes, tiroir, page, crayon et ambiances du chapitre 1 sont réutilisés.
+
+| Fichier | Moment | Lien | Licence |
+|---|---|---|---|
+| `feu_bidon.mp3` | Carnet brûlé dans le bidon | https://pixabay.com/sound-effects/nature-fire-burning-sound-228105/ | Pixabay |
+| `papier_brule.mp3` | Les pages brûlent | https://pixabay.com/sound-effects/film-special-effects-paper-burn-6927/ | Pixabay |
+| `papier_dechire.mp3` | Feuille déchirée | https://pixabay.com/sound-effects/film-special-effects-paper-rip-twice-252619/ | Pixabay |
+| `papier_froisse.mp3` | Cacher une feuille, couette, kraft | https://pixabay.com/sound-effects/crumping-paper-109585/ | Pixabay |
+| `briquet.mp3` | Morceaux brûlés au-dessus de l’évier | https://pixabay.com/sound-effects/film-special-effects-lighter-click-271118/ | Pixabay |
+| `parquet.wav (ou .mp3)` | Latte du parquet (« Creaking old floorboard ») | https://mixkit.co/free-sound-effects/creaking-floorboard/ | Mixkit |
+| `fouille.mp3` | La mère, puis le père, fouillent | https://pixabay.com/sound-effects/film-special-effects-searching-a-bag-415807/ | Pixabay |
+| `poncage.mp3` | Poncer à l’atelier | https://pixabay.com/sound-effects/film-special-effects-construction-sanding-wood-sandpaper-71263/ | Pixabay |
+| `vis.mp3` | Calepin caché dans le pot de vis | https://pixabay.com/sound-effects/household-small-metal-objects-moving-26616/ | Pixabay |
