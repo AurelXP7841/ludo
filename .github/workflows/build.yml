@@ -1,0 +1,82 @@
+name: Compiler Ludo
+
+on:
+  push:
+    branches: [main, master]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+env:
+  GODOT: "4.8"
+
+jobs:
+  windows:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Installer Godot et les modèles d'export
+        run: |
+          set -e
+          base="https://github.com/godotengine/godot-builds/releases/download/${GODOT}-stable"
+          wget -q "$base/Godot_v${GODOT}-stable_linux.x86_64.zip" -O godot.zip
+          wget -q "$base/Godot_v${GODOT}-stable_export_templates.tpz" -O modeles.tpz
+          unzip -q godot.zip -d "$RUNNER_TEMP/godot"
+          mv "$RUNNER_TEMP/godot/Godot_v${GODOT}-stable_linux.x86_64" "$RUNNER_TEMP/godot/godot"
+          mkdir -p "$HOME/.local/share/godot/export_templates/${GODOT}.stable"
+          unzip -q modeles.tpz -d "$RUNNER_TEMP/modeles"
+          mv "$RUNNER_TEMP/modeles/templates/"* "$HOME/.local/share/godot/export_templates/${GODOT}.stable/"
+          rm godot.zip modeles.tpz
+          echo "$RUNNER_TEMP/godot" >> "$GITHUB_PATH"
+
+      - name: Vérifier le projet
+        run: |
+          godot --headless --path . --import 2>&1 | tee import.log
+          if grep -E "Parse Error|Compile Error" import.log; then exit 1; fi
+
+      - name: Robot de test (joue le chapitre 1)
+        run: |
+          set +e
+          timeout 900 godot --headless --path . res://tests/test.tscn 2>&1 | tee test.log
+          if grep -E "Parse Error|Compile Error" test.log; then exit 1; fi
+          if grep -q "RESULTAT: OK" test.log && ! grep -q "SCRIPT ERROR" test.log; then
+            echo "TEST=Test automatique du chapitre 1 : réussi." >> "$GITHUB_ENV"
+          else
+            echo "TEST=ATTENTION : le test automatique a échoué. Envoyez le fichier test.log joint à Claude." >> "$GITHUB_ENV"
+          fi
+
+      - name: Exporter pour Windows
+        run: |
+          mkdir -p build
+          godot --headless --path . --export-release "Windows Desktop" build/Ludo.exe 2>&1 | tee export.log
+          test -f build/Ludo.exe
+          cp CREDITS.md build/
+
+      - name: Publier la Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -e
+          version=$(tr -d ' \r\n' < VERSION)
+          chapitre=${version#0.}
+          chapitre=${chapitre%%.*}
+          archive="Ludo-chapitre-${chapitre}-windows.zip"
+          (cd build && zip -qr "../$archive" .)
+          cp NOTES_VERSION.md notes.md
+          printf '\n\n%s\n' "$TEST" >> notes.md
+          if gh release view "v$version" >/dev/null 2>&1; then
+            gh release upload "v$version" "$archive" test.log --clobber
+            gh release edit "v$version" --notes-file notes.md
+          else
+            gh release create "v$version" "$archive" test.log --target "$GITHUB_SHA" --title "Ludo v$version" --notes-file notes.md
+          fi
+
+      - name: Garder les journaux
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: journaux
+          path: "*.log"
+          if-no-files-found: ignore
