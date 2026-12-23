@@ -28,5 +28,6 @@
   "parquet": {"fichier": "parquet", "bus": "Effets", "db": 0, "boucle": false, "moment": "Latte du parquet"},
   "fouille": {"fichier": "fouille", "bus": "Effets", "db": 0, "boucle": false, "moment": "La mère ou le père fouille"},
   "poncage": {"fichier": "poncage", "bus": "Effets", "db": -4, "boucle": true, "moment": "Poncer à l’atelier"},
-  "vis": {"fichier": "vis", "bus": "Effets", "db": 0, "boucle": false, "moment": "Pot de vis"}
+  "vis": {"fichier": "vis", "bus": "Effets", "db": 0, "boucle": false, "moment": "Pot de vis"},
+  "respiration": {"fichier": "respiration", "bus": "Effets", "db": -2, "boucle": true, "moment": "Ludo serre les poings"}
 }

@@ -26,3 +26,9 @@
 - Ajouts hors histoire (à valider) : répliques au retour des appareils, quatre cachettes avec 40 s (la mère en contrôle deux au hasard), ponçage, réplique du collègue.
 - Robot du chapitre 1 corrigé (il visait un point après le déclenchement de la scène).
 - Le dépôt reçu n’avait pas les personnages lisses ni les portes du couloir cités dans le document de reprise : à vérifier avec l’auteur.
+
+## Chapitre 3 (23/12/2026)
+- Écrit (v0.3) ; pas encore essayé par l’auteur. Images non contrôlées, aucun son écouté.
+- Ajouts hors histoire (à valider) : photo regardée d’abord dans la chambre, pensées de Ludo, poings à maintenir puis relâcher, la sœur qui suit dans l’escalier.
+- Corrigé au chapitre 2 : les sons « papier_brule » et « vis » s’arrêtent avec leur scène.
+- Chapitre 4 : seulement après accord.

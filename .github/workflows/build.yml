@@ -36,13 +36,13 @@ jobs:
           godot --headless --path . --import 2>&1 | tee import.log
           if grep -E "Parse Error|Compile Error" import.log; then exit 1; fi
 
-      - name: Robot de test (joue le chapitre 1)
+      - name: Robot de test (joue les chapitres)
         run: |
           set +e
           timeout 900 godot --headless --path . res://tests/test.tscn 2>&1 | tee test.log
           if grep -E "Parse Error|Compile Error" test.log; then exit 1; fi
           if grep -q "RESULTAT: OK" test.log && ! grep -q "SCRIPT ERROR" test.log; then
-            echo "TEST=Test automatique du chapitre 1 : réussi." >> "$GITHUB_ENV"
+            echo "TEST=Test automatique : réussi." >> "$GITHUB_ENV"
           else
             echo "TEST=ATTENTION : le test automatique a échoué. Envoyez le fichier test.log joint à Claude." >> "$GITHUB_ENV"
           fi

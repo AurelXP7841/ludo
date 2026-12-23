@@ -49,7 +49,7 @@ func au_menu() -> void:
 func mettre_en_pause() -> void:
 	_souris_avant = Input.mouse_mode
 	get_tree().paused = true
-	for id in ["pas_bois", "pas_escalier", "crayon", "couverts", "coeur"]:
+	for id in ["pas_bois", "pas_escalier", "crayon", "couverts", "coeur", "respiration"]:
 		Sons.boucle(id, false)
 	Input.mouse_mode = Input.MOUSE_MODE_VISIBLE
 	menus.pause()
@@ -63,6 +63,9 @@ func reprendre() -> void:
 		Sons.boucle("couverts", true)
 	if chapitre != null and chapitre.get("etat") == "montee":
 		Sons.boucle("coeur", true)
+	if chapitre != null and chapitre.get("etat") == "poings":
+		Sons.boucle("coeur", true)
+		Sons.boucle("respiration", true)
 
 
 func _unhandled_input(event: InputEvent) -> void:

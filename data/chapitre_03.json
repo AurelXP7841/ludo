@@ -1,0 +1,54 @@
+{
+  "personnages": {
+    "ludo":  {"nom": "Ludo", "couleur": "#f0a35e"},
+    "mere":  {"nom": "La mère", "couleur": "#e0607a"},
+    "pere":  {"nom": "Le père", "couleur": "#7fa6d9"},
+    "soeur": {"nom": "La petite sœur", "couleur": "#b9a2e0"},
+    "pensee": {"nom": "", "couleur": "#d9d4c7", "italique": true}
+  },
+  "objectifs": {
+    "photo": "Regarder la photo du costume",
+    "salon": "Descendre au salon",
+    "montrer": "Leur montrer la photo",
+    "monter": "Remonter dans la chambre"
+  },
+  "dialogues": {
+    "debut": [{"qui": "pensee", "texte": "Ce n’est pas de la haine. C’est presque pire : ils ne comprennent pas, et ils ne veulent pas comprendre."}],
+    "photo": [{"qui": "pensee", "texte": "Un renard, fait sur mesure. Avec mon salaire d’apprenti, je peux le payer. Je vais leur en parler."}],
+    "annonce": [
+      {"qui": "ludo", "texte": "Voilà ce que je voudrais acheter. Un costume de renard, fait sur mesure. Ça coûte mille deux cents euros, mais j’ai de quoi le payer avec mon salaire d’apprenti."},
+      {"qui": "pensee", "texte": "Ma mère regarde l’écran, puis moi, puis de nouveau l’écran, comme si elle cherchait la blague."}
+    ],
+    "dispute_1": [
+      {"qui": "mere", "texte": "Mais t’es taré jusqu’à l’os, ma parole. T’as de la merde à la place du cerveau."},
+      {"qui": "ludo", "texte": "Maman, laisse-moi expliquer, c’est un loisir comme…"},
+      {"qui": "mere", "texte": "On a pondu un cinglé. Tu entends ça ? Dix-neuf ans à lui torcher le cul, pour que ce connard s’en colle un en fourrure avec une queue au bout. Le plus gros gâchis de ma vie, il est là, debout devant moi."}
+    ],
+    "dispute_2": [
+      {"qui": "pensee", "texte": "Mon père se passe la main sur le visage, plus épuisé que furieux."},
+      {"qui": "pere", "texte": "Mille deux cents euros pour une peau de bête. Des branleurs sur Internet t’ont retourné le crâne, pauvre crétin. Tu étais normal avant, Ludo. Qu’est-ce qu’ils t’ont fait, ces gens ?"},
+      {"qui": "ludo", "texte": "Personne ne m’a rien fait, bordel ! J’ai dix-neuf ans, c’est mon fric, c’est ma vie, alors lâchez-moi, merde !"},
+      {"qui": "pere", "texte": "Ta vie ? Regarde-toi !"}
+    ],
+    "dispute_3": [
+      {"qui": "pensee", "texte": "Elle recule d’un pas, comme devant un inconnu inquiétant."},
+      {"qui": "mere", "texte": "T’es détraqué. Une erreur, une chiure. Si j’avais su quelle merde allait sortir de mon ventre, jamais je ne t’aurais gardé."},
+      {"qui": "pensee", "texte": "Le mot reste suspendu dans la pièce."}
+    ],
+    "calme": [
+      {"qui": "ludo", "texte": "Vous me regardez comme si j’étais malade. Je suis exactement le même qu’hier. La seule différence, c’est que maintenant, vous savez."},
+      {"qui": "pere", "texte": "Justement. On aurait préféré ne jamais savoir qu’on avait élevé une merde pareille."}
+    ],
+    "commande": [
+      {"qui": "pensee", "texte": "Je range mon téléphone. Aucune porte ne claquera."},
+      {"qui": "ludo", "texte": "Je commanderai ce costume. Que vous soyez d’accord ou pas."},
+      {"qui": "mere", "texte": "Pas ici ! Ta saloperie de costume ne passera jamais ma porte, et si tu continues, toi non plus !"}
+    ],
+    "soeur": [
+      {"qui": "soeur", "texte": "Tu peux le faire livrer chez mon amie Inès, si tu veux."}
+    ]
+  },
+  "resumes": {
+    "dispute": "Ludo montre à ses parents la photo d’un costume de renard à 1 200 €, qu’il veut payer avec son salaire. Ils refusent, l’insultent violemment et le rejettent. Ludo répond qu’il le commandera quand même."
+  }
+}

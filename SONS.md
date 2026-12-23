@@ -41,3 +41,11 @@ Même dossier : `assets/audio/`. Les musiques, pas, portes, tiroir, page, crayon
 | `fouille.mp3` | La mère, puis le père, fouillent | https://pixabay.com/sound-effects/film-special-effects-searching-a-bag-415807/ | Pixabay |
 | `poncage.mp3` | Poncer à l’atelier | https://pixabay.com/sound-effects/film-special-effects-construction-sanding-wood-sandpaper-71263/ | Pixabay |
 | `vis.mp3` | Calepin caché dans le pot de vis | https://pixabay.com/sound-effects/household-small-metal-objects-moving-26616/ | Pixabay |
+
+# Sons du chapitre 3
+
+Les autres sons sont repris des chapitres précédents.
+
+| Fichier | Moment | Lien | Licence |
+|---|---|---|---|
+| `respiration.mp3` | Ludo serre les poings | https://pixabay.com/sound-effects/people-male-breathing-slow-14558/ | Pixabay |

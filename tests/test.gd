@@ -1,5 +1,5 @@
 extends Node
-## Robot qui joue les chapitres 1 et 2 du début à la fin, en marchant réellement.
+## Robot qui joue les chapitres 1 à 3 du début à la fin, en marchant réellement.
 
 var jeu: Node
 var ch: Node
@@ -22,6 +22,7 @@ func _ready() -> void:
 	await _parcours()
 	await _cas_annexes()
 	await _chapitre_2()
+	await _chapitre_3()
 	for e in echecs:
 		print("ECHEC: ", e)
 	print("RESULTAT: ", "OK" if echecs.is_empty() else "ECHEC")
@@ -245,6 +246,69 @@ func _chapitre_2() -> void:
 	await _jusqua(func() -> bool: return ch.etat == "atelier" and ch.joueur.libre, "carnet brûlé en résumé")
 	_lancer_2("soir")
 	await _jusqua(func() -> bool: return ch.etat == "couloir" and ch.joueur.libre, "reprise soir")
+	Reglages.valeurs["passer_scenes"] = false
+	jeu.au_menu()
+	await _images(5)
+
+
+func _lancer_3(etape: String) -> void:
+	fini = false
+	jeu.lancer(3, etape)
+	ch = jeu.chapitre
+	ch.termine.disconnect(jeu.au_menu)
+	ch.termine.connect(func() -> void: fini = true)
+
+
+func _monter_au_palier() -> void:
+	await _marcher(2.0, 3.0)
+	await _marcher(5.2, 4.3)
+	# Pas plus loin : la scène du palier bloque Ludo dès z = -1,7.
+	await _marcher(5.2, -1.6)
+
+
+func _chapitre_3() -> void:
+	Reglages.valeurs["passer_scenes"] = false
+	_lancer_3("debut")
+	if not await _jusqua(func() -> bool: return ch.z["photo"].actif and ch.joueur.libre, "chapitre 3, réveil"):
+		return
+	await _marcher(-1.75, -3.3)
+	await _activer("photo")
+	if not await _jusqua(func() -> bool: return ch.etat == "descente" and ch.joueur.libre, "photo regardée"):
+		return
+	await _marcher(1.0, -3.0)
+	await _activer("porte")
+	await _images(40)
+	await _marcher(3.0, -3.0)
+	await _marcher(5.2, -2.3)
+	await _marcher(5.2, 4.3)
+	await _marcher(2.0, 3.0)
+	await _marcher(0.8, 1.8)
+	await _marcher(-3.8, 1.8)
+	if not await _jusqua(func() -> bool: return ch.z["montrer"].actif, "arrivée au salon"):
+		return
+	await _activer("montrer")
+	if not await _jusqua(func() -> bool: return ch.etat == "poings", "dispute"):
+		return
+	Input.action_press("interagir")
+	await _jusqua(func() -> bool: return "Relâchez" in ch.ui._invite.text, "poings serrés")
+	Input.action_release("interagir")
+	if not await _jusqua(func() -> bool: return ch.etat == "montee" and ch.joueur.libre, "dispute finie"):
+		return
+	await _monter_au_palier()
+	if not await _jusqua(func() -> bool: return fini, "palier, fin du chapitre 3"):
+		return
+	if Reglages.chapitre != 4:
+		echecs.append("sauvegarde de fin du chapitre 3 absente")
+	# Reprises de sauvegarde et résumé de la dispute.
+	Reglages.valeurs["passer_scenes"] = true
+	_lancer_3("salon")
+	await _jusqua(func() -> bool: return ch.z["montrer"].actif and ch.joueur.libre, "reprise salon")
+	ch.z["montrer"].active.emit()
+	await _jusqua(func() -> bool: return ch.etat == "montee" and ch.joueur.libre, "dispute en résumé")
+	_lancer_3("montee")
+	await _jusqua(func() -> bool: return ch.etat == "montee" and ch.joueur.libre, "reprise montée")
+	await _monter_au_palier()
+	await _jusqua(func() -> bool: return fini, "fin après reprise")
 	Reglages.valeurs["passer_scenes"] = false
 	jeu.au_menu()
 	await _images(5)

@@ -55,7 +55,7 @@ ACTE 1 — La maison (maison de plus en plus froide)
  [x] 2  Champ de bataille silencieux : cachettes, inspection, carnet
         brûlé, atelier, fouille du père, la sœur, ticket. LIVRÉ (v0.2),
         pas encore essayé par l'auteur.
- [ ] 3  Mille deux cents euros : salon, photo du costume sur le
+ [x] 3  (LIVRÉ v0.3, à essayer) Mille deux cents euros : salon, photo du costume sur le
         téléphone, dispute, la sœur propose Inès.
  [ ] 4  La gamelle : ordres obéir/attendre/résister + jauge de volonté
         (change pensées et couleurs, pas les événements), paiement

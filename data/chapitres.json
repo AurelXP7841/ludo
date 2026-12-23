@@ -1,5 +1,6 @@
 [
   {"numero": 1, "titre": "L’annonce", "script": "res://scripts/chapitres/chapitre_01.gd"},
   {"numero": 2, "titre": "Un champ de bataille silencieux", "script": "res://scripts/chapitres/chapitre_02.gd"},
-  {"numero": 3, "titre": "Mille deux cents euros", "script": ""}
+  {"numero": 3, "titre": "Mille deux cents euros", "script": "res://scripts/chapitres/chapitre_03.gd"},
+  {"numero": 4, "titre": "La gamelle", "script": ""}
 ]

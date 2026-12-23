@@ -364,7 +364,8 @@ func _sac_de_sport() -> void:
 		var feu := Sons.jouer_3d("feu_bidon", jardin, Jardin.BIDON + Vector3(0, 1, 0))
 		if feu != null:
 			feu.unit_size = 12.0
-		Sons.jouer("papier_brule")
+		# Attaché au jardin : le son s’arrête avec la scène.
+		Sons.jouer_3d("papier_brule", jardin, Jardin.BIDON + Vector3(0, 1, 0))
 		await ui.fondu(0.0, 1.5)
 		await _parler("brule")
 		await _attendre(2.0)
@@ -438,8 +439,10 @@ func _pot() -> void:
 	z["pot"].actif = false
 	_bloquer(true)
 	_objectif("")
-	Sons.jouer_3d("vis", maison, Vector3(43.4, 1.2, -3.6))
+	var son_vis := Sons.jouer_3d("vis", maison, Vector3(43.4, 1.2, -3.6))
 	await _parler("pot")
+	if is_instance_valid(son_vis):
+		son_vis.queue_free()
 	await _carte("Le soir")
 	_manteau()
 
