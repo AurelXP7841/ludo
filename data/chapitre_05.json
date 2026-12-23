@@ -1,0 +1,46 @@
+{
+  "personnages": {
+    "ludo":  {"nom": "Ludo", "couleur": "#f0a35e"},
+    "mere":  {"nom": "La mère", "couleur": "#e0607a"},
+    "pere":  {"nom": "Le père", "couleur": "#7fa6d9"},
+    "kai":   {"nom": "Kaï", "couleur": "#6fd0b0"},
+    "melanie": {"nom": "Mélanie (modératrice)", "couleur": "#d99be0"},
+    "membre": {"nom": "Un membre", "couleur": "#c9c9d6"},
+    "pensee": {"nom": "", "couleur": "#d9d4c7", "italique": true}
+  },
+  "objectifs": {
+    "couette": "Se glisser sous la couette",
+    "salon": "Rejoindre ses parents au salon"
+  },
+  "dialogues": {
+    "debut": [{"qui": "pensee", "texte": "Des semaines à obéir, mécaniquement. Mais la nuit, quelque chose recommence à bouger."}],
+    "serveur": [{"qui": "pensee", "texte": "En cherchant des dessins de renards, un serveur Discord de furries. Une heure à lire sans oser écrire."}],
+    "raconter": [{"qui": "pensee", "texte": "Alors, peu à peu, je raconte tout : la gamelle, les ordres, le carnet brûlé, le compte bloqué, le costume."}],
+    "gorge": [{"qui": "pensee", "texte": "Pour la première fois depuis des semaines, ma gorge se desserre."}],
+    "adresse": [{"qui": "pensee", "texte": "Je donne même mon adresse à Kaï et à Mélanie. Au cas où."}],
+    "temps": [{"qui": "pensee", "texte": "Je n’en aurai pas le temps."}],
+    "lecture": [{"qui": "pensee", "texte": "Un jeudi soir. Elle entre sans frapper, pour récupérer du linge. L’ordinateur est resté ouvert."}],
+    "appel": [
+      {"qui": "pensee", "texte": "Elle appelle son mari d’une voix blanche."},
+      {"qui": "pere", "texte": "Il raconte nos affaires à des inconnus. Des adultes, en plus. Une bande d’enfoirés qui encouragent ce petit con dans ses délires."}
+    ],
+    "assis": [{"qui": "pere", "texte": "Assis."}],
+    "tirade": [{"qui": "mere", "texte": "On t’a donné une chance de revenir à la raison. Et toi, sale petit fumier, tu es allé chialer chez tes dégénérés pour nous faire passer pour des monstres. Tu me files la gerbe. T’es une pourriture, un parasite qu’on a nourri à notre table. À partir de maintenant, c’est fini."}],
+    "plainte": [{"qui": "pere", "texte": "Et si ces gens te recontactent, on porte plainte. Ces fumiers se foutent de toi, et toi, pauvre cloche, tu ne vois rien ?"}],
+    "aide": [{"qui": "ludo", "texte": "Ils voulaient juste m’aider."}],
+    "hurle": [
+      {"qui": "pere", "texte": "ASSIS !"},
+      {"qui": "pensee", "texte": "Je le suis déjà."}
+    ]
+  },
+  "mesures": [
+    "Plus d’ordinateur, plus de téléphone, plus d’Internet à la maison.",
+    "Son père le conduira à l’atelier le matin et viendra le chercher le soir, à l’heure exacte.",
+    "Il mangera seul dans la cuisine, par terre, après la famille.",
+    "La porte de sa chambre restera ouverte jour et nuit. Sa mère passera vérifier toutes les heures.",
+    "Sa petite sœur n’a plus le droit de lui parler."
+  ],
+  "resumes": {
+    "salon": "Les parents ont confisqué l’ordinateur et le téléphone. Ils insultent Ludo, coupent tout contact avec le serveur et sa sœur, et surveillent chacun de ses gestes. Ludo répond que ces gens voulaient juste l’aider."
+  }
+}

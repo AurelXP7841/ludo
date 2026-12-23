@@ -38,3 +38,9 @@
 - Chapitre 4 écrit (v0.4), pas encore essayé par l’auteur, images non contrôlées.
 - Ajouts hors histoire (à valider) : « Assis » à maintenir la première fois puis immédiat à la fin, pensées de Ludo à la première personne, assiette à côté de la gamelle.
 - Chapitre 5 : seulement après accord.
+
+## Chapitre 5 (23/12/2026)
+- Écrit (v0.5), pas encore essayé par l’auteur, images non contrôlées.
+- Ajouts hors histoire (à valider) : messages tapés en maintenant E, nom du salon « Le terrier », intrusion en plan de caméra, mesures en cartons, « lever les yeux » à maintenir.
+- Corrigé : sons du chapitre 4 sans champ « boucle » (ils ne se jouaient pas).
+- Chapitre 6 : seulement après accord.

@@ -30,8 +30,9 @@
   "poncage": {"fichier": "poncage", "bus": "Effets", "db": -4, "boucle": true, "moment": "Poncer à l’atelier"},
   "vis": {"fichier": "vis", "bus": "Effets", "db": 0, "boucle": false, "moment": "Pot de vis"},
   "respiration": {"fichier": "respiration", "bus": "Effets", "db": -2, "boucle": true, "moment": "Ludo serre les poings"},
-  "gamelle": {"fichier": "gamelle", "bus": "Effets", "db": 0, "moment": "La gamelle est posée"},
-  "claquement_doigts": {"fichier": "claquement_doigts", "bus": "Effets", "db": 0, "moment": "Le père claque des doigts"},
-  "clavier": {"fichier": "clavier", "bus": "Effets", "db": 0, "moment": "Taper sur l’ordinateur"},
-  "erreur": {"fichier": "erreur", "bus": "Effets", "db": 0, "moment": "Paiement refusé"}
+  "gamelle": {"fichier": "gamelle", "bus": "Effets", "db": 0, "boucle": false, "moment": "La gamelle est posée"},
+  "claquement_doigts": {"fichier": "claquement_doigts", "bus": "Effets", "db": 0, "boucle": false, "moment": "Le père claque des doigts"},
+  "clavier": {"fichier": "clavier", "bus": "Effets", "db": 0, "boucle": false, "moment": "Taper sur l’ordinateur"},
+  "erreur": {"fichier": "erreur", "bus": "Effets", "db": 0, "boucle": false, "moment": "Paiement refusé"},
+  "notification": {"fichier": "notification", "bus": "Effets", "db": -2, "boucle": false, "moment": "Nouveau message"}
 }

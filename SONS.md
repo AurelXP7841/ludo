@@ -58,3 +58,9 @@ Les autres sons sont repris des chapitres précédents.
 | `claquement_doigts.mp3` | Les ordres | https://pixabay.com/sound-effects/film-special-effects-finger-snap-179180/ | Pixabay |
 | `clavier.mp3` | Le formulaire | https://pixabay.com/sound-effects/technology-typing-on-laptop-39237/ | Pixabay |
 | `erreur.mp3` | Paiement refusé | https://pixabay.com/sound-effects/film-special-effects-error-126627/ | Pixabay |
+
+# Sons du chapitre 5
+
+| Fichier | Moment | Lien | Licence |
+|---|---|---|---|
+| `notification.mp3` | Nouveau message | https://pixabay.com/sound-effects/film-special-effects-new-notification-010-352755/ | Pixabay |

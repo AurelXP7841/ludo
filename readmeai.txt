@@ -60,7 +60,7 @@ ACTE 1 — La maison (maison de plus en plus froide)
  [x] 4  (LIVRÉ v0.4, à essayer) La gamelle : ordres obéir/attendre/résister + jauge de volonté
         (change pensées et couleurs, pas les événements), paiement
         refusé à l'atelier (cinématique/ordinateur).
- [ ] 5  Le serveur : ordinateur utilisable, Discord à choix (Kaï,
+ [x] 5  (LIVRÉ v0.5, à essayer) Le serveur : ordinateur utilisable, Discord à choix (Kaï,
         Mélanie), la mère découvre, nouvelles règles.
 ACTE 2 — Le perron
  [ ] 6  Coups de balai (cinématique), « ARRÊTEZ ! ».

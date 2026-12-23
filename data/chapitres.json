@@ -3,5 +3,6 @@
   {"numero": 2, "titre": "Un champ de bataille silencieux", "script": "res://scripts/chapitres/chapitre_02.gd"},
   {"numero": 3, "titre": "Mille deux cents euros", "script": "res://scripts/chapitres/chapitre_03.gd"},
   {"numero": 4, "titre": "La gamelle", "script": "res://scripts/chapitres/chapitre_04.gd"},
-  {"numero": 5, "titre": "Le serveur", "script": ""}
+  {"numero": 5, "titre": "Le serveur", "script": "res://scripts/chapitres/chapitre_05.gd"},
+  {"numero": 6, "titre": "Le perron", "script": ""}
 ]

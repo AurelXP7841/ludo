@@ -1,5 +1,5 @@
 extends Node
-## Robot qui joue les chapitres 1 à 4 du début à la fin, en marchant réellement.
+## Robot qui joue les chapitres 1 à 5 du début à la fin, en marchant réellement.
 
 var jeu: Node
 var ch: Node
@@ -24,6 +24,7 @@ func _ready() -> void:
 	await _chapitre_2()
 	await _chapitre_3()
 	await _chapitre_4()
+	await _chapitre_5()
 	for e in echecs:
 		print("ECHEC: ", e)
 	print("RESULTAT: ", "OK" if echecs.is_empty() else "ECHEC")
@@ -375,6 +376,40 @@ func _chapitre_4() -> void:
 	await _jusqua(func() -> bool: return ch.etat == "carnet" and ch.joueur.libre, "chapitre 4 en résumé")
 	_lancer_4("banque")
 	await _jusqua(func() -> bool: return fini, "reprise banque en résumé")
+	Reglages.valeurs["passer_scenes"] = false
+	jeu.au_menu()
+	await _images(5)
+
+
+func _lancer_5(etape: String) -> void:
+	fini = false
+	jeu.lancer(5, etape)
+	ch = jeu.chapitre
+	ch.termine.disconnect(jeu.au_menu)
+	ch.termine.connect(func() -> void: fini = true)
+
+
+func _chapitre_5() -> void:
+	Reglages.valeurs["passer_scenes"] = false
+	_lancer_5("debut")
+	if not await _ordre_4("couette", Vector3(-3.0, 3.05, -3.3)):
+		return
+	Input.action_press("interagir")
+	var salon: bool = await _jusqua(func() -> bool: return ch.etat == "retour" and ch.joueur.libre, "chapitre 5, serveur et intrusion")
+	Input.action_release("interagir")
+	if not salon or not await _ordre_4("salon", Vector3(-3.8, 0.05, 0.6)):
+		return
+	if not await _jusqua(func() -> bool: return ch.etat == "regard", "chapitre 5, mesures"):
+		return
+	Input.action_press("interagir")
+	var fin: bool = await _jusqua(func() -> bool: return fini, "fin du chapitre 5")
+	Input.action_release("interagir")
+	if fin and Reglages.chapitre != 6:
+		echecs.append("sauvegarde de fin du chapitre 5 absente")
+	Reglages.valeurs["passer_scenes"] = true
+	_lancer_5("salon")
+	await _ordre_4("salon", Vector3(-3.8, 0.05, 0.6))
+	await _jusqua(func() -> bool: return ch.etat == "regard", "chapitre 5 en résumé")
 	Reglages.valeurs["passer_scenes"] = false
 	jeu.au_menu()
 	await _images(5)

@@ -53,7 +53,7 @@ func _charger(id: String) -> AudioStream:
 		var chemin: String = DOSSIER + str(info["fichier"]) + ext
 		if ResourceLoader.exists(chemin):
 			var flux: AudioStream = (load(chemin) as AudioStream).duplicate()
-			if info["boucle"]:
+			if info.get("boucle", false):
 				if flux is AudioStreamMP3 or flux is AudioStreamOggVorbis:
 					flux.set("loop", true)
 				elif flux is AudioStreamWAV:
@@ -95,7 +95,7 @@ func jouer_3d(id: String, parent: Node3D, position := Vector3.ZERO) -> AudioStre
 	lecteur.position = position
 	lecteur.unit_size = 4.0
 	parent.add_child(lecteur)
-	if not catalogue[id]["boucle"]:
+	if not catalogue[id].get("boucle", false):
 		lecteur.finished.connect(lecteur.queue_free)
 	lecteur.play()
 	return lecteur

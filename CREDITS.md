@@ -15,3 +15,5 @@ Pixabay Content License, sauf `parquet` : Mixkit Sound Effects Free License. Lie
 - `respiration.mp3` (chapitre 3) : « Male Breathing Slow », Pixabay Content License, https://pixabay.com/sound-effects/people-male-breathing-slow-14558/
 
 Chapitre 4 (Pixabay Content License) : « Water Pouring » (405458), « Finger Snap » (179180), « Typing on laptop » (39237), « Error » (126627). Liens dans SONS.md.
+
+Chapitre 5 : « New Notification 010 » (Universfield, Pixabay Content License), https://pixabay.com/sound-effects/film-special-effects-new-notification-010-352755/
