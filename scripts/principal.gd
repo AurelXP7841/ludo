@@ -63,6 +63,8 @@ func reprendre() -> void:
 		Sons.boucle("couverts", true)
 	if chapitre != null and chapitre.get("etat") == "montee":
 		Sons.boucle("coeur", true)
+	if chapitre != null and chapitre.get("etat") == "assis":
+		Sons.boucle("coeur", true)
 	if chapitre != null and chapitre.get("etat") == "poings":
 		Sons.boucle("coeur", true)
 		Sons.boucle("respiration", true)

@@ -12,6 +12,8 @@ const TRACES := [
 	[[85, -35], [50, -20]],
 ]
 
+## Tracés à suivre ; chaque chapitre peut en donner d’autres avant l’ajout à la scène.
+var traces: Array = TRACES
 var _feuille: Control
 var _points: Array = []
 var _rang := 0
@@ -48,8 +50,8 @@ func _position(p: Array) -> Vector2:
 func _dessiner() -> void:
 	var centre := _feuille.size * 0.5
 	_feuille.draw_rect(Rect2(centre - Vector2(260, 250), Vector2(520, 480)), Color("#efe6d2"))
-	for i in TRACES.size():
-		var suite: Array = TRACES[i]
+	for i in traces.size():
+		var suite: Array = traces[i]
 		for j in suite.size():
 			var fait := i < _rang or (i == _rang and j < _indice)
 			if fait and j > 0:
@@ -65,27 +67,27 @@ func _saisie(event: InputEvent) -> void:
 	if event is InputEventMouse and _appuye:
 		if event is InputEventMouseMotion:
 			_bouge = 0.15
-		if _rang < TRACES.size() and event.position.distance_to(_position(TRACES[_rang][_indice])) < 26.0:
+		if _rang < traces.size() and event.position.distance_to(_position(traces[_rang][_indice])) < 26.0:
 			avancer_point()
 
 
 func avancer_point() -> void:
-	if _rang >= TRACES.size():
+	if _rang >= traces.size():
 		return
 	_indice += 1
 	_bouge = 0.25
-	if _indice >= TRACES[_rang].size():
+	if _indice >= traces[_rang].size():
 		_rang += 1
 		_indice = 0
 	_feuille.queue_redraw()
-	if _rang >= TRACES.size():
+	if _rang >= traces.size():
 		_terminer()
 
 
 func _unhandled_input(event: InputEvent) -> void:
-	if event.is_action_pressed("interagir") and _rang < TRACES.size():
+	if event.is_action_pressed("interagir") and _rang < traces.size():
 		get_viewport().set_input_as_handled()
-		while _rang < TRACES.size():
+		while _rang < traces.size():
 			avancer_point()
 
 

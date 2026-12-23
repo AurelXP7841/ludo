@@ -1,5 +1,5 @@
 extends Node
-## Robot qui joue les chapitres 1 à 3 du début à la fin, en marchant réellement.
+## Robot qui joue les chapitres 1 à 4 du début à la fin, en marchant réellement.
 
 var jeu: Node
 var ch: Node
@@ -23,6 +23,7 @@ func _ready() -> void:
 	await _cas_annexes()
 	await _chapitre_2()
 	await _chapitre_3()
+	await _chapitre_4()
 	for e in echecs:
 		print("ECHEC: ", e)
 	print("RESULTAT: ", "OK" if echecs.is_empty() else "ECHEC")
@@ -60,7 +61,8 @@ func _viser(point: Vector3) -> void:
 func _marcher(x: float, z: float) -> void:
 	var limite := 900
 	Input.action_press("avancer")
-	while Vector2(ch.joueur.position.x - x, ch.joueur.position.z - z).length() > 0.25 and limite > 0:
+	# S’arrête aussi quand une scène prend la main en chemin.
+	while Vector2(ch.joueur.position.x - x, ch.joueur.position.z - z).length() > 0.25 and limite > 0 and ch.joueur.libre:
 		var d: Vector3 = Vector3(x, 0, z) - ch.joueur.position
 		ch.joueur.orienter(rad_to_deg(atan2(-d.x, -d.z)))
 		await get_tree().physics_frame
@@ -262,8 +264,7 @@ func _lancer_3(etape: String) -> void:
 func _monter_au_palier() -> void:
 	await _marcher(2.0, 3.0)
 	await _marcher(5.2, 4.3)
-	# Pas plus loin : la scène du palier bloque Ludo dès z = -1,7.
-	await _marcher(5.2, -1.6)
+	await _marcher(5.2, -2.3)
 
 
 func _chapitre_3() -> void:
@@ -309,6 +310,71 @@ func _chapitre_3() -> void:
 	await _jusqua(func() -> bool: return ch.etat == "montee" and ch.joueur.libre, "reprise montée")
 	await _monter_au_palier()
 	await _jusqua(func() -> bool: return fini, "fin après reprise")
+	Reglages.valeurs["passer_scenes"] = false
+	jeu.au_menu()
+	await _images(5)
+
+
+func _lancer_4(etape: String) -> void:
+	fini = false
+	jeu.lancer(4, etape)
+	ch = jeu.chapitre
+	ch.termine.disconnect(jeu.au_menu)
+	ch.termine.connect(func() -> void: fini = true)
+
+
+## Attend la zone, se place au point donné, vise et active.
+func _ordre_4(nom: String, pos: Vector3) -> bool:
+	if not await _jusqua(func() -> bool: return ch.z[nom].actif and ch.joueur.libre, "chapitre 4, " + nom):
+		return false
+	ch.joueur.position = pos
+	await _images(10)
+	await _activer(nom)
+	return true
+
+
+func _chapitre_4() -> void:
+	Reglages.valeurs["passer_scenes"] = false
+	_lancer_4("debut")
+	Input.action_press("interagir")
+	var assis: bool = await _jusqua(func() -> bool: return ch.etat == "ordres", "chapitre 4, gamelle")
+	Input.action_release("interagir")
+	if not assis:
+		return
+	if not await _ordre_4("plaid", Vector3(-3.8, 0.05, 1.0)):
+		return
+	if not await _ordre_4("ici", Vector3(-4.6, 0.05, -1.2)):
+		return
+	if not await _ordre_4("assiette", Vector3(-2.6, 0.05, -1.9)):
+		return
+	Input.action_press("interagir")
+	var mange: bool = await _jusqua(func() -> bool: return ch.z["canape"].actif, "assiette")
+	Input.action_release("interagir")
+	if not mange or not await _ordre_4("canape", Vector3(-3.8, 0.05, 2.4)):
+		return
+	if not await _ordre_4("carnet", Vector3(-1.2, 3.05, -3.2)):
+		return
+	await _images(5)
+	for c in ch.get_children():
+		if c is Dessin:
+			for i in 60:
+				c.avancer_point()
+	if not await _ordre_4("ordinateur", Vector3(40.6, 0.05, 0.4)):
+		return
+	Input.action_press("interagir")
+	var paye: bool = await _jusqua(func() -> bool: return ch.etat == "banque", "paiement refusé")
+	Input.action_release("interagir")
+	if not paye or not await _ordre_4("tablette", Vector3(-1.5, 0.05, -1.0)):
+		return
+	if not await _jusqua(func() -> bool: return fini, "fin du chapitre 4"):
+		return
+	if Reglages.chapitre != 5:
+		echecs.append("sauvegarde de fin du chapitre 4 absente")
+	Reglages.valeurs["passer_scenes"] = true
+	_lancer_4("debut")
+	await _jusqua(func() -> bool: return ch.etat == "carnet" and ch.joueur.libre, "chapitre 4 en résumé")
+	_lancer_4("banque")
+	await _jusqua(func() -> bool: return fini, "reprise banque en résumé")
 	Reglages.valeurs["passer_scenes"] = false
 	jeu.au_menu()
 	await _images(5)

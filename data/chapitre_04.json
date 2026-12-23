@@ -1,0 +1,55 @@
+{
+  "personnages": {
+    "ludo":  {"nom": "Ludo", "couleur": "#f0a35e"},
+    "mere":  {"nom": "La mère", "couleur": "#e0607a"},
+    "pere":  {"nom": "Le père", "couleur": "#7fa6d9"},
+    "soeur": {"nom": "La petite sœur", "couleur": "#b9a2e0"},
+    "pensee": {"nom": "", "couleur": "#d9d4c7", "italique": true}
+  },
+  "objectifs": {
+    "couche": "« Couché ! » S’allonger sur le plaid du salon",
+    "ici": "« Ici ! » Aller devant sa mère",
+    "assiette": "Manger : l’assiette est par terre",
+    "canape": "S’asseoir sur le canapé",
+    "carnet": "Sortir le carnet",
+    "ordinateur": "Commander le costume sur l’ordinateur de l’atelier",
+    "tablette": "Rejoindre son père à la cuisine"
+  },
+  "dialogues": {
+    "gamelle": [
+      {"qui": "pensee", "texte": "Ce soir-là, quelque chose a basculé dans la maison. Elle a posé une gamelle d’eau par terre, à côté du frigo."},
+      {"qui": "mere", "texte": "Tu veux être un clebs ? Alors lape ta flotte par terre, sale raclure. Une chaise, c’est pour les êtres humains, et toi, t’es qu’une merde à quatre pattes."}
+    ],
+    "assis": [{"qui": "pere", "texte": "Assis, sale clébard."}],
+    "assis_fait": [
+      {"qui": "pensee", "texte": "Une seconde d’hésitation. Une seule. Le carrelage est froid. Je regarde mes mains. Quelque chose se serre dans ma poitrine, mais je ne dis rien."},
+      {"qui": "pere", "texte": "Voilà. Tu vois que tu sais le faire."}
+    ],
+    "jours": [{"qui": "pensee", "texte": "Les jours suivants, la routine s’installe. J’arrête de résister."}],
+    "couche": [{"qui": "pensee", "texte": "Sur le plaid, les yeux au plafond. Sans un mot. Une petite voix répète que ce n’est pas juste."}],
+    "ici": [{"qui": "pensee", "texte": "Je traverse la maison et je m’arrête, tête basse. Obéir abrège la scène."}],
+    "assiette": [{"qui": "pensee", "texte": "Accroupi, sans lever les yeux. Vide et docile, comme si j’avais éteint quelque chose pour tenir."}],
+    "pas_canape": [{"qui": "mere", "texte": "Pas le canapé."}],
+    "soeur": [
+      {"qui": "soeur", "texte": "Ludo, arrête, dis-leur non !"},
+      {"qui": "pensee", "texte": "Je lui souris. Un sourire fatigué, qui ne me ressemble pas."},
+      {"qui": "ludo", "texte": "C’est plus facile comme ça."},
+      {"qui": "mere", "texte": "Regarde-le, ce pauvre con, le cul par terre. Suffisait de le dresser. Obéir comme un clébard, c’est le seul talent de cette larve."}
+    ],
+    "carnet": [{"qui": "pensee", "texte": "Un renard dans une cage ouverte. Il n’ose pas en sortir."}],
+    "matin": [{"qui": "pensee", "texte": "Le formulaire, le paiement : mille deux cents euros, livraison chez l’amie de ma sœur. Sans colère. Comme on cède à une envie qu’on n’a plus la force de faire taire."}],
+    "refus": [{"qui": "pensee", "texte": "Paiement refusé. Je rafraîchis la page. Puis j’ouvre l’application de la banque."}],
+    "plafond": [{"qui": "pensee", "texte": "Plafond de la carte : zéro. Ils sont cotitulaires depuis le début de mon apprentissage. Ils ont été prévenus dès la première tentative."}],
+    "banque": [{"qui": "pere", "texte": "Mille deux cents euros pour une peau de bête. J’ai appelé la banque, pauvre débile, le compte est bloqué pour tes conneries. Pose ton cul. Assis."}],
+    "bon_garcon": [
+      {"qui": "pere", "texte": "Bon garçon."},
+      {"qui": "pensee", "texte": "Ces deux mots me transpercent plus qu’une gifle. Je baisse la tête pour qu’on ne voie pas mes yeux."},
+      {"qui": "pensee", "texte": "Jusqu’où est-ce que je vais les laisser faire ?"}
+    ]
+  },
+  "resumes": {
+    "gamelle": "La mère pose une gamelle d’eau par terre et insulte Ludo. Le père lui ordonne de s’asseoir sur le carrelage. Ludo obéit.",
+    "ordres": "Les jours suivants, Ludo obéit sans protester aux ordres humiliants de ses parents. Sa sœur le supplie de dire non. Il répond que c’est plus facile comme ça.",
+    "banque": "Le père a fait bloquer le compte. Il ordonne à Ludo de s’asseoir ; Ludo obéit aussitôt, puis se demande jusqu’où il les laissera faire."
+  }
+}

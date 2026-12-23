@@ -13,3 +13,5 @@ Note : quelques musiques Pixabay sont enregistrées au Content ID ; cela ne conc
 Pixabay Content License, sauf `parquet` : Mixkit Sound Effects Free License. Liens dans `SONS.md`.
 
 - `respiration.mp3` (chapitre 3) : « Male Breathing Slow », Pixabay Content License, https://pixabay.com/sound-effects/people-male-breathing-slow-14558/
+
+Chapitre 4 (Pixabay Content License) : « Water Pouring » (405458), « Finger Snap » (179180), « Typing on laptop » (39237), « Error » (126627). Liens dans SONS.md.

@@ -57,7 +57,7 @@ ACTE 1 — La maison (maison de plus en plus froide)
         pas encore essayé par l'auteur.
  [x] 3  (LIVRÉ v0.3, à essayer) Mille deux cents euros : salon, photo du costume sur le
         téléphone, dispute, la sœur propose Inès.
- [ ] 4  La gamelle : ordres obéir/attendre/résister + jauge de volonté
+ [x] 4  (LIVRÉ v0.4, à essayer) La gamelle : ordres obéir/attendre/résister + jauge de volonté
         (change pensées et couleurs, pas les événements), paiement
         refusé à l'atelier (cinématique/ordinateur).
  [ ] 5  Le serveur : ordinateur utilisable, Discord à choix (Kaï,

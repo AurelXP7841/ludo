@@ -32,3 +32,9 @@
 - Ajouts hors histoire (à valider) : photo regardée d’abord dans la chambre, pensées de Ludo, poings à maintenir puis relâcher, la sœur qui suit dans l’escalier.
 - Corrigé au chapitre 2 : les sons « papier_brule » et « vis » s’arrêtent avec leur scène.
 - Chapitre 4 : seulement après accord.
+
+## Chapitre 4 (23/12/2026)
+- L’auteur a validé le chapitre 3.
+- Chapitre 4 écrit (v0.4), pas encore essayé par l’auteur, images non contrôlées.
+- Ajouts hors histoire (à valider) : « Assis » à maintenir la première fois puis immédiat à la fin, pensées de Ludo à la première personne, assiette à côté de la gamelle.
+- Chapitre 5 : seulement après accord.

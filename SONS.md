@@ -49,3 +49,12 @@ Les autres sons sont repris des chapitres précédents.
 | Fichier | Moment | Lien | Licence |
 |---|---|---|---|
 | `respiration.mp3` | Ludo serre les poings | https://pixabay.com/sound-effects/people-male-breathing-slow-14558/ | Pixabay |
+
+# Sons du chapitre 4
+
+| Fichier | Moment | Lien | Licence |
+|---|---|---|---|
+| `gamelle.mp3` | La gamelle est posée | https://pixabay.com/sound-effects/film-special-effects-water-pouring-405458/ | Pixabay |
+| `claquement_doigts.mp3` | Les ordres | https://pixabay.com/sound-effects/film-special-effects-finger-snap-179180/ | Pixabay |
+| `clavier.mp3` | Le formulaire | https://pixabay.com/sound-effects/technology-typing-on-laptop-39237/ | Pixabay |
+| `erreur.mp3` | Paiement refusé | https://pixabay.com/sound-effects/film-special-effects-error-126627/ | Pixabay |
